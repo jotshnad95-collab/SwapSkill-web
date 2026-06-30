@@ -2,7 +2,7 @@ import { useState } from "react";
 
 function MatchCard({ user }) {
   // Temporary random match percentage
-  const match = Math.floor(Math.random() * 21) + 80;
+  const match = user.match || 0;
 
   const [showProfile, setShowProfile] = useState(false);
 
